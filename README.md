@@ -1,4 +1,4 @@
-# CODZE
+# CODZE   [Architecture: MERN Stack with AI-powered features]
 
 # Project Overview
 
@@ -18,6 +18,16 @@ CODZEE eliminates this friction by embedding an AI chatbot directly into the cod
 CODZEE provides a unified platform where users can read problems, write code,
 and get AI-assisted suggestions instantly. 
 The integrated AI assistant helps with debugging, code generation, and conceptual understanding — all in one place.
+
+“Implemented an Online Judge System that compiles and executes user code, validates outputs against predefined test cases, and ensures accurate solution evaluation.”
+
+# Tech Stack
+Frontend: React.js, Tailwind CSS
+Backend: Node.js, Express.js
+Database: MongoDB
+Authentication: JWT (JSON Web Token)
+AI Integration: Google Gemini API
+Other Tools: REST APIs, WebSockets (if used), Git
 
 # 🧠 Key Features
 Integrated AI Chatbot for real-time coding assistance
